@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797990325122,
+  "lastUpdate": 1797991294105,
   "repoUrl": "https://github.com/alies-dev/psalm-plugin-laravel",
   "entries": {
     "Plugin Performance": [
@@ -21935,6 +21935,41 @@ window.BENCHMARK_DATA = {
             "name": "Wall time",
             "value": 34.99,
             "range": "± 0.88",
+            "unit": "s"
+          },
+          {
+            "name": "Peak memory",
+            "value": 973,
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "5278175+alies-dev@users.noreply.github.com",
+            "name": "Alies Lapatsin",
+            "username": "alies-dev"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ac999924a4fc52679afc4d57003e5b30060a180c",
+          "message": "test: accept the `average()` deprecation of the next Laravel 13 minor (#2549)",
+          "timestamp": "2026-12-23T02:45:52+01:00",
+          "tree_id": "45c2db022eba191a2e14f92edd2c1fdb6e84e1f2",
+          "url": "https://github.com/alies-dev/psalm-plugin-laravel/commit/ac999924a4fc52679afc4d57003e5b30060a180c"
+        },
+        "date": 1797991292540,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Wall time",
+            "value": 36.94,
+            "range": "± 0.26",
             "unit": "s"
           },
           {
