@@ -32,6 +32,9 @@ use Psalm\Type\Union;
  * The handler adds taint sinks at those operators/functions; a secret-tainted operand
  * flowing in makes Psalm emit TaintedUserSecret/TaintedSystemSecret.
  *
+ * Known gaps, not watched: `switch` and `match` on a secret, and partial leaks such as
+ * str_starts_with(), str_contains(), preg_match() or a loose in_array() / array_search().
+ *
  * Per-kind emission is expected, not a bug: the sink matches USER_SECRET | SYSTEM_SECRET,
  * and Psalm's taint engine reports once per matching kind. A value carrying both taints
  * (e.g. a decrypt() result, whose stub unescapes both) therefore raises BOTH issues at the
