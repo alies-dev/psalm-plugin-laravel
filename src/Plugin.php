@@ -1253,3 +1253,5 @@ final class Plugin implements PluginEntryPointInterface, PluginFixableIssuesInte
         return new \Psalm\Progress\DefaultProgress();
     }
 }
+
+/** @psalm-suppress TaintedInput */
