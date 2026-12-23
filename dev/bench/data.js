@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797969388279,
-  "repoUrl": "https://github.com/psalm/psalm-plugin-laravel",
+  "lastUpdate": 1797990325122,
+  "repoUrl": "https://github.com/alies-dev/psalm-plugin-laravel",
   "entries": {
     "Plugin Performance": [
       {
@@ -21905,6 +21905,41 @@ window.BENCHMARK_DATA = {
           {
             "name": "Peak memory",
             "value": 977,
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "5278175+alies-dev@users.noreply.github.com",
+            "name": "Alies Lapatsin",
+            "username": "alies-dev"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0382641b9d424e93b6597c8473f621fc8ef0cb63",
+          "message": "build(deps): require Psalm 7.48.0 and drop the `lock()` schema stubs (#2546)\n\nPsalm 7.48.0 enforces @method param unions of four or more literals (vimeo/psalm#12247).",
+          "timestamp": "2026-12-23T02:10:35+01:00",
+          "tree_id": "015947a5339c349d970ac2a88481be1d97202eb5",
+          "url": "https://github.com/alies-dev/psalm-plugin-laravel/commit/0382641b9d424e93b6597c8473f621fc8ef0cb63"
+        },
+        "date": 1797990323456,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Wall time",
+            "value": 34.99,
+            "range": "± 0.88",
+            "unit": "s"
+          },
+          {
+            "name": "Peak memory",
+            "value": 973,
             "unit": "MB"
           }
         ]
